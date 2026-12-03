@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apokrin — Advanced IT, Cloud &amp; Digital Transformation Services</title>
+    <meta name="description" content="Apokrin delivers enterprise IT consulting, cloud solutions, staffing, data analytics, big data, database management, infrastructure, mobility, and HRMS solutions." />
+    <meta property="og:title" content="Apokrin — Advanced IT, Cloud &amp; Digital Transformation Services" />
+    <meta property="og:description" content="Apokrin delivers enterprise IT consulting, cloud solutions, staffing, data analytics, big data, database management, infrastructure, mobility, and HRMS solutions." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/AvenirNextLTPro-Bold.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="/fonts/AvenirNextLTPro-Regular.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="/fonts/AvenirNextLTPro-Demi.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('apokrin-theme');
+          var theme = saved === 'green' || saved === 'orange' || saved === 'blue' ? saved : 'blue';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'blue');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-[#0A1128] antialiased selection:bg-[var(--color-glow)] selection:text-[#0A1128]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
